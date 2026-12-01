@@ -66,7 +66,7 @@ export default [
   { r:  8, leg: 1, a: "sijad",    b: "walid",    ag: 4, bg: 2 },
   { r:  8, leg: 1, a: "abid",     b: "mrinmoy",  ag: 1, bg: 0 },
   { r:  8, leg: 1, a: "piyal",    b: "arittro",  ag: 4, bg: 2 },
-  { r:  8, leg: 1, a: "mahir",    b: "abdulla",  ag: null, bg: null },
+  { r:  8, leg: 1, a: "mahir",    b: "abdulla",  ag: 3, bg: 2 },
   { r:  8, leg: 1, a: "jaheen",   b: "seam",     ag: null, bg: null },
 
   // Round 9
