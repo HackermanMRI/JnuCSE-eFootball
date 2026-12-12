@@ -70,7 +70,7 @@ export default [
   { r:  8, leg: 1, a: "jaheen",   b: "seam",     ag: 0, bg: 1 },
 
   // Round 9
-  { r:  9, leg: 1, a: "jaheen",   b: "mahir",    ag: null, bg: null },
+  { r:  9, leg: 1, a: "jaheen",   b: "mahir",    ag: 1, bg: 6 },
   { r:  9, leg: 1, a: "seam",     b: "piyal",    ag: null, bg: null },
   { r:  9, leg: 1, a: "jihad",    b: "abid",     ag: null, bg: null },
   { r:  9, leg: 1, a: "abdulla",  b: "walid",    ag: null, bg: null },
