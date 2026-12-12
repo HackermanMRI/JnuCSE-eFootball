@@ -83,7 +83,7 @@ export default [
   { r: 10, leg: 2, a: "robi",      b: "rifat",     ag: 1, bg: 0 },
   { r: 10, leg: 2, a: "sun",       b: "rimon",     ag: 0, bg: 1 },
   { r: 10, leg: 2, a: "sabid",     b: "nahid",     ag: 0, bg: 3 },
-  { r: 10, leg: 2, a: "shuvo",     b: "aliul",     ag: null, bg: null },
+  { r: 10, leg: 2, a: "shuvo",     b: "aliul",     ag: 0, bg: 5 },
 
   // Round 11
   { r: 11, leg: 2, a: "sun",       b: "arnish",    ag: null, bg: null },
